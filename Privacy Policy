@@ -1,0 +1,16 @@
+# Privacy Policy for Floader
+
+This privacy policy governs your use of the Floader extension.
+
+## Data Collection and Use
+Floader does not collect, store, or transmit any personal data to external servers. 
+The extension accesses the current tab's URL and monitors network requests in real-time solely to detect media links. 
+
+## Data Processing
+All data processing occurs locally on the user's device. Detected links are only passed to the local Floader desktop application via a custom protocol at the user's direct request.
+
+## Third Parties
+We do not sell, trade, or otherwise transfer your information to outside parties.
+
+## Contact
+If you have any questions, contact us at: zhivoglas@gmail.com
